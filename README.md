@@ -1,147 +1,31 @@
-<div align="center">
+# Tanay Guha
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2800&pause=900&color=7F52FF&center=true&vCenter=true&width=700&lines=I+ship.+I+don%27t+just+code.;Android+%E2%9A%94+Web+%E2%9A%94+AI+%E2%9A%94+Full+Stack;Kotlin+%2B+Compose+%2B+React+%2B+Supabase;Zero+to+Deployed.+Every.+Single.+Time." alt="Typing SVG" />
+**Android & web developer** · Student in India · [tanayguha07@gmail.com](mailto:tanayguha07@gmail.com)
 
-<br/>
+I build Android apps with **Kotlin** and **Jetpack Compose**, and web tools with **React** and **TypeScript**. I’m open to internships and junior developer roles.
 
-[![](https://visitcount.itsvg.in/api?id=s4sxam&label=Profile%20Views&color=7&icon=5&pretty=true)](https://visitcount.itsvg.in)
-&nbsp;&nbsp;
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white&style=flat-square)](https://instagram.com/s3sxam)
-&nbsp;&nbsp;
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=flat-square)](mailto:tanayguha07@gmail.com)
+## Selected projects
 
-</div>
+### <img src="https://raw.githubusercontent.com/s4sxam/warrior/06edbfd47099081ad612f0ce1c1edbc19e4f0a1b/app/src/main/res/mipmap-hdpi/ic_launcher.png" width="28" height="28" align="center" alt=""> &nbsp; Warrior 2026
 
----
+Warrior started as an offline Android tracker for a single habit. When I added support for multiple habits, I wrote a Jetpack DataStore migration to preserve existing check-ins and streaks.
 
-## ◈ &nbsp; IDENTITY MATRIX
+[Source](https://github.com/s4sxam/warrior) · [Data migration](https://github.com/s4sxam/warrior/blob/06edbfd47099081ad612f0ce1c1edbc19e4f0a1b/app/src/main/java/com/tanay/warrior2026/data/WarriorRepository.kt#L72-L91) · [Android releases](https://github.com/s4sxam/warrior/releases)
 
-**Tanay ⌬** &nbsp;·&nbsp; `s4sxam` &nbsp;·&nbsp; Student Developer → Full-Stack Architect &nbsp;·&nbsp; India 🇮🇳
+### <img src="https://raw.githubusercontent.com/s4sxam/Universal-Sticker-Extractor/f61439a2372c4c5ffcf8d720a8bd51dc190ce8d5/public/icon-192.png" width="32" height="32" align="center" alt=""> &nbsp; Universal Sticker Extractor
 
-> *"Every project I ship teaches me something the docs never could."*
+This React app extracts and converts Telegram stickers without uploading the ZIP. If two stickers would export as `face.png`, it saves the second as `face (2).png` so neither gets overwritten.
 
-<br/>
+[Live demo](https://universal-sticker-extractor.vercel.app/) (choose **Try sample pack**) · [Source](https://github.com/s4sxam/Universal-Sticker-Extractor) · [Archive tests](https://github.com/s4sxam/Universal-Sticker-Extractor/blob/f61439a2372c4c5ffcf8d720a8bd51dc190ce8d5/tests/archive.test.js#L50-L120)
 
-🔨 &nbsp; **Currently Building**
+### <img src="https://raw.githubusercontent.com/s4sxam/Phyansy/1f974737d5da9d8b941828b81ffc8ce376c759fc/assets/logo.svg" width="32" height="32" align="center" alt=""> &nbsp; Phyansy
 
-- ⚔️ &nbsp; **Warrior 2026** — Android streak tracker · Jetpack Compose + MVVM
-- 📰 &nbsp; **sXamTop** — Kotlin news reader · Hilt DI + encrypted storage
-- ☕ &nbsp; **Café PWA** — AI-integrated ordering system · offline support
+I kept opening new tabs to look up constants during physics homework, so I built Phyansy. It puts 292 equations, 79 constants, and a calculator in one place. Try searching for `escape velocity`.
 
-<br/>
+[Live demo](https://phyansy.vercel.app/) · [Source](https://github.com/s4sxam/Phyansy)
 
-🤝 &nbsp; **Open to** &nbsp; Collabs &nbsp;·&nbsp; Open Source &nbsp;·&nbsp; Cool Builds
+### <img src="https://raw.githubusercontent.com/s4sxam/sXamTop/f4149e48b38e454a0c19b340f65f5c2a97578ce0/logo.svg" width="28" height="28" align="center" alt=""> &nbsp; sXamTop
 
-📬 &nbsp; **Reach me** &nbsp; tanayguha07@gmail.com
+This Android news reader combines RSS and NewsAPI headlines in one feed and filters out duplicate stories. Kotlin Flow keeps the feed in sync with bookmarks saved locally in Room.
 
----
-
-## ◈ &nbsp; TECH ARSENAL
-
-<div align="center">
-
-### ⚡ Mobile
-![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-
-### 🌐 Web
-![React](https://img.shields.io/badge/React-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-%2306B6D4.svg?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer%20Motion-black?style=for-the-badge&logo=framer&logoColor=white)
-
-### 🔧 Backend & Infra
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-![Vultr](https://img.shields.io/badge/Vultr-007BFC.svg?style=for-the-badge&logo=vultr)
-![Google Cloud](https://img.shields.io/badge/GCP-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-
-### 🧠 Also know my way around
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![R](https://img.shields.io/badge/R-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white)
-![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20CC-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white)
-
-</div>
-
----
-
-## ◈ &nbsp; SHIPPED PROJECTS
-
-| Project | Stack | What it does |
-|--------|-------|--------------|
-| ⚔️ **[Warrior 2026](https://github.com/s4sxam/warrior)** | `Kotlin` `Jetpack Compose` | Military-themed habit tracker & dopamine detox app. Track battles. Build discipline. |
-| 📰 **sXamTop** | `Kotlin` `Hilt DI` `Encrypted Storage` | Smart news reader with dependency injection and security baked in |
-| ☕ **Café PWA** | `React` `TypeScript` `Supabase` | AI-integrated café ordering system with offline support |
-
----
-
-## ◈ &nbsp; GITHUB METRICS
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=s4sxam&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true"/>
-&nbsp;
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=s4sxam&theme=tokyonight&hide_border=true&layout=compact&count_private=true"/>
-
-<br/>
-
-<img src="https://nirzak-streak-stats.vercel.app/?user=s4sxam&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-![](https://github-profile-trophy.vercel.app/?username=s4sxam&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7)
-
-</div>
-
----
-
-## ◈ &nbsp; COMMIT ACTIVITY
-
-<div align="center">
-
-[![Tanay's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=s4sxam&theme=tokyo-night&hide_border=true&area=true)](https://github.com/s4sxam)
-
-</div>
-
----
-
-## ◈ &nbsp; DEEP EXPERTISE
-
-<div align="center">
-
-| 📱 Android | 🌐 Web | ⚙️ Patterns |
-|:---:|:---:|:---:|
-| Jetpack Compose architecture | PWAs that work offline | Hilt DI & clean architecture |
-| MVVM + State management | AI integrations in real apps | Encrypted storage & security |
-| End-to-end Android builds | React + TypeScript at scale | Zero → deployed, fast |
-
-</div>
-
----
-
-<div align="center">
-
-### &nbsp; Let's build something that matters. &nbsp;
-
-<br/>
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white&style=for-the-badge)](https://instagram.com/s3sxam)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:tanayguha07@gmail.com)
-
-</div>
+[Source](https://github.com/s4sxam/sXamTop) · [Feed logic](https://github.com/s4sxam/sXamTop/blob/f4149e48b38e454a0c19b340f65f5c2a97578ce0/app/src/main/java/com/sxam/sxamtop/ui/home/HomeViewModel.kt#L37-L80)
